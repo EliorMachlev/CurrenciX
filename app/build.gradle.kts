@@ -24,10 +24,10 @@ import javax.imageio.ImageIO
 
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
     // Generates the serializers of the providers' @Serializable response
     // classes (model/provider/api), so nothing is read by reflection.
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
     // Roborazzi drives the JVM screenshot-test task (recordRoborazzi{Flavor}Debug)
     // used by the .github/workflows/screenshots.yaml job. Runs on top of
     // Robolectric Native Graphics — no device or emulator required.
@@ -409,7 +409,7 @@ dependencies {
     // @Serializable classes (model/provider/api) through Retrofit's
     // converter; the app's own files go through its JSON tree
     // (repository/json).
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     // Retrofit: type-safe HTTP interfaces layered on top of the shared OkHttp
     // client (see util/RetrofitProvider.kt).
     val retrofitVersion = "3.0.0"
