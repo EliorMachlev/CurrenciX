@@ -3,4 +3,4 @@
 # workflow sets up):
 #   pip-compile --allow-unsafe --generate-hashes --strip-extras requirements.in
 # Dependabot (pip, this directory) recompiles it when zizmor has a new release.
-zizmor==1.32.0
+zizmor==1.33.1
