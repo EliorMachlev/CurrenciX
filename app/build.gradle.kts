@@ -355,7 +355,7 @@ dependencies {
     // 2.4.21 (stubs since 1.8, but an old version all the same, which the
     // OWASP scan flags).
     implementation(platform("org.jetbrains.kotlin:kotlin-bom:${getKotlinPluginVersion()}"))
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     // kotlinx.collections.immutable: exposes @Immutable persistent collection
     // types (ImmutableList / PersistentList / ...) so Compose stability
     // inference can skip recomposition of composables whose only "unstable"
@@ -419,7 +419,7 @@ dependencies {
     // The pre-release BOM: Compose 1.13.0-beta02 and Material 3 1.5.0-beta02,
     // for their text-field keyboard (IME) and list-prefetch fixes. Back to
     // `compose-bom` once both are stable.
-    val composeBomVersion = "2026.10.01"
+    val composeBomVersion = "2026.12.01"
     implementation(platform("androidx.compose:compose-bom-alpha:$composeBomVersion"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")
